@@ -16,9 +16,9 @@
   <DefaultLocale>vi-VN</DefaultLocale>
   <DisplayName DefaultValue="PDF → Word"/>
   <Description DefaultValue="Chèn trang PDF vào Word dưới dạng ảnh đã cắt lề, tự co giãn theo căn lề trang."/>
-  <IconUrl DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/assets/icon-64.png"/>
-  <HighResolutionIconUrl DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/assets/icon-128.png"/>
-  <SupportUrl DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/"/>
+  <IconUrl DefaultValue="https://hiepsitemple.github.io/pdf2word/assets/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://hiepsitemple.github.io/pdf2word/assets/icon-128.png"/>
+  <SupportUrl DefaultValue="https://hiepsitemple.github.io/pdf2word/"/>
 
   <Hosts>
     <Host Name="Document"/>
@@ -30,7 +30,7 @@
   </Requirements>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/taskpane.html"/>
+    <SourceLocation DefaultValue="https://hiepsitemple.github.io/pdf2word/taskpane.html"/>
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
 
@@ -72,12 +72,12 @@
 
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16" DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/assets/icon-16.png"/>
-        <bt:Image id="Icon.32" DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/assets/icon-32.png"/>
-        <bt:Image id="Icon.80" DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/assets/icon-80.png"/>
+        <bt:Image id="Icon.16" DefaultValue="https://hiepsitemple.github.io/pdf2word/assets/icon-16.png"/>
+        <bt:Image id="Icon.32" DefaultValue="https://hiepsitemple.github.io/pdf2word/assets/icon-32.png"/>
+        <bt:Image id="Icon.80" DefaultValue="https://hiepsitemple.github.io/pdf2word/assets/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://YOUR-USERNAME.github.io/pdf2word/taskpane.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://hiepsitemple.github.io/pdf2word/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="Group.Label" DefaultValue="PDF"/>
