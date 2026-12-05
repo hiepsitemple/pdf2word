@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; font-size: 13px; color: #242424; background: #fff; }
+main { padding: 12px 14px 24px; }
+h1 { font-size: 18px; margin: 0 0 4px; }
+h2 { font-size: 13px; margin: 14px 0 6px; color: #0f548c; text-transform: uppercase; letter-spacing: .03em; }
+.muted { color: #616161; margin: 0 0 10px; }
+.small { font-size: 12px; }
+label { display: block; margin: 6px 0; }
+label.row { display: flex; align-items: center; gap: 6px; margin: 5px 0; }
+input[type=text], input[type=number], select {
+  width: 100%; margin-top: 3px; padding: 5px 6px; border: 1px solid #8a8886; border-radius: 3px; font: inherit; background: #fff;
+}
+input[type=checkbox] { margin: 0; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+details { margin-top: 6px; }
+summary { cursor: pointer; color: #0f548c; }
+.drop { display: block; padding: 18px 10px; text-align: center; border: 2px dashed #8a8886; border-radius: 6px; cursor: pointer; background: #faf9f8; }
+.drop.over, .drop:hover { border-color: #0f6cbd; background: #eff6fc; }
+.drop.has { border-style: solid; border-color: #0f6cbd; }
+.area { display: flex; justify-content: space-between; align-items: center; margin: 8px 0 2px; padding: 6px 8px; background: #f3f2f1; border-radius: 4px; }
+button { font: inherit; padding: 7px 12px; border: 1px solid #8a8886; border-radius: 4px; background: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button.primary { background: #0f6cbd; border-color: #0f6cbd; color: #fff; font-weight: 600; }
+button.link { border: 0; background: none; color: #0f6cbd; padding: 0; text-decoration: underline; }
+.buttons { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.progress { height: 6px; background: #e1dfdd; border-radius: 3px; margin-top: 12px; overflow: hidden; }
+#progressBar { height: 100%; width: 0; background: #0f6cbd; transition: width .15s; }
+.status { margin: 8px 0; min-height: 1.4em; white-space: pre-wrap; }
+.status.err { color: #a4262c; }
+.status.ok { color: #107c10; }
+#preview { display: block; max-width: 100%; margin-top: 8px; border: 1px solid #c8c6c4; background: #fff; }
